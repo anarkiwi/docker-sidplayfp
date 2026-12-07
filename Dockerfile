@@ -8,8 +8,8 @@
 # its own project, and libsidplayfp's configure only warns when it is missing,
 # producing a library that fails at play time with "Requested SID emulation not
 # built in". tests/smoke.sh plays a tune to catch that.
-ARG SIDPLAYFP_VERSION=v3.2.3
-ARG LIBSIDPLAYFP_VERSION=v3.1.2
+ARG SIDPLAYFP_VERSION=v3.3.0
+ARG LIBSIDPLAYFP_VERSION=v3.2.0
 ARG LIBRESIDFP_VERSION=v1.3.0
 
 FROM ubuntu:26.04 AS builder
